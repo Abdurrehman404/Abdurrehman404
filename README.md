@@ -39,7 +39,10 @@ Official Odoo partner. I deliver full implementations and deep eCommerce customi
 Multi-agent architectures with LangGraph and BullMQ, AI QA pipelines, and content-automation systems (transcreation across multiple languages) — built as real, queue-backed, production services rather than notebooks.
 
 **🔐 Backend & infrastructure depth**
-PostgreSQL internals (MVCC, query planning, indexing), Spring Boot + JOOQ, Redis/BullMQ job processing, Docker, AWS, and the security layer around it — email deliverability (DMARC/SPF/DKIM), TLS/SSH, and compliance frameworks including HIPAA and SOC 2.
+PostgreSQL internals (MVCC, query planning, indexing), Spring Boot + JOOQ, Redis/BullMQ job processing, Docker, AWS, and the security layer around it — email deliverability (DMARC/SPF/DKIM), TLS/SSH, and hardening to compliance-grade standards.
+
+**🛡️ Compliance-driven engineering**
+I build for regulated industries where "secure enough" isn't a phrase. I architect and deliver systems aligned to **SOC 2 Type II** and **HIPAA** — access controls, audit trails, encryption in transit and at rest, segregation of duties, and the documentation trail auditors actually ask for. If your product handles PHI or needs to pass a security review to close enterprise deals, this is my lane.
 
 ---
 
@@ -77,6 +80,14 @@ PostgreSQL internals (MVCC, query planning, indexing), Spring Boot + JOOQ, Redis
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonaws&logoColor=white)
 
+**Compliance & Standards**
+![SOC 2 Type II](https://img.shields.io/badge/SOC_2_Type_II-0B5394?style=flat&logo=amazonaws&logoColor=white)
+![HIPAA](https://img.shields.io/badge/HIPAA-005EB8?style=flat&logo=healthjs&logoColor=white)
+
+**Languages**
+![English](https://img.shields.io/badge/English-Fluent-2E7D32?style=flat)
+![Spanish](https://img.shields.io/badge/Spanish-Proficient-C60B1E?style=flat)
+
 ---
 
 ### 📊 GitHub
@@ -98,6 +109,7 @@ I take on select ERP, SaaS platform, MVP, and AI-integration projects. If you ne
   <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-Contact_me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="YOUR_LINKEDIN_URL"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="YOUR_UPWORK_URL"><img src="https://img.shields.io/badge/Upwork-Hire_me-6FDA44?style=for-the-badge&logo=upwork&logoColor=white" alt="Upwork" /></a>
+  <a href="https://reverral.com"><img src="https://img.shields.io/badge/reverral.com-Visit-FF6B35?style=for-the-badge" alt="reverral.com" /></a>
 </p>
 
 <p align="center"><sub>Based in Lahore, Pakistan · Working with clients worldwide</sub></p>
