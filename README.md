@@ -106,9 +106,9 @@ I take on select ERP, SaaS platform, MVP, and AI-integration projects. If you ne
 
 <p align="center">
   <a href="https://www.duwizer.com"><img src="https://img.shields.io/badge/Website-Duwizer-714B67?style=for-the-badge" alt="Website" /></a>
-  <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-Contact_me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="YOUR_LINKEDIN_URL"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="YOUR_UPWORK_URL"><img src="https://img.shields.io/badge/Upwork-Hire_me-6FDA44?style=for-the-badge&logo=upwork&logoColor=white" alt="Upwork" /></a>
+  <a href="mailto:abdurrehmanakbar2001@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/abdur-rehman-akbar/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.upwork.com/freelancers/abdurrehman007"><img src="https://img.shields.io/badge/Upwork-Hire_me-6FDA44?style=for-the-badge&logo=upwork&logoColor=white" alt="Upwork" /></a>
   <a href="https://reverral.com"><img src="https://img.shields.io/badge/reverral.com-Visit-FF6B35?style=for-the-badge" alt="reverral.com" /></a>
 </p>
 
